@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>📝 My To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="head">
+      <h1>📝 My To-Do List</h1>
+      <p id="progress-text" class="sub">Let's get things done ✨</p>
+      <div class="bar" aria-hidden="true"><div id="bar-fill" class="bar-fill"></div></div>
+    </header>
+
+    <form id="todo-form" class="add-row">
+      <input id="todo-input" type="text" placeholder="✏️ What needs to be done?" autocomplete="off" aria-label="New task" required>
+      <button type="submit">➕ Add</button>
+    </form>
+
+    <div class="filters" role="group" aria-label="Filter tasks">
+      <button class="filter active" data-filter="all">📋 All</button>
+      <button class="filter" data-filter="active">⏳ Pending</button>
+      <button class="filter" data-filter="done">✅ Done</button>
+    </div>
+
+    <ul id="todo-list" class="list"></ul>
+    <p id="empty" class="empty" hidden>🎉 Nothing here yet. Add your first task above!</p>
+
+    <footer class="foot">
+      <span id="count">0 tasks left</span>
+      <button id="clear-done" class="link-btn">🧹 Clear done</button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
